@@ -8,8 +8,9 @@ Stdlib only. Gate: UTF-8 text, 1 to 180 characters, not only whitespace.
 import os
 
 ENTRY = (
-    "Drop one egg into the last 90 seconds and swirl it into silk ribbons "
-    "through the broth. One egg, one pot, six minutes, ramen-shop rich."
+    "Drain the noodles, toss in one cheese slice with the seasoning, then "
+    "stir 20 seconds until it melts into a silky golden sauce that coats "
+    "every strand like a $12 bowl."
 )
 
 
